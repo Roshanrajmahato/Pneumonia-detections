@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pneumonia Detection</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <style>
+    body {
+      background: linear-gradient(to top, #c9d6ff, #e2e2e2);
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0;
+    }
+    .card {
+      border-radius: 20px;
+      padding: 30px;
+      max-width: 600px;
+      text-align: center;
+      background: white;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .btn-custom {
+      background-color: #198754;
+      color: white;
+      border: none;
+      transition: 0.3s;
+    }
+    .btn-custom:hover {
+      background-color: #146c43;
+    }
+    .btn-equal {
+      padding: 10px 25px;
+      font-size: 18px;
+      border-radius: 8px;
+      min-width: 180px;
+      text-align: center;
+    }
+    img {
+      max-width: 80%;
+      border-radius: 12px;
+      margin: 15px 0;
+      object-fit: contain;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2 class="text-primary">Understanding Pneumonia</h2>
+    <p>
+      Pneumonia is a lung infection that inflames the air sacs in one or both lungs. It can cause cough, fever, and difficulty breathing. Early detection and proper care are crucial for recovery and preventing complications. The disease can be caused by bacteria, viruses, or fungi. In severe cases, it may require hospitalization. 
+      Pneumonia is most dangerous for infants, young children, the elderly, and people with weakened immune systems.
+    </p>
+
+    <img src="{{ url_for('static', filename='images/pneumonia_diagram.jpg') }}" alt="Pneumonia Diagram"/>
+
+    <!-- Side-by-side equal buttons -->
+    <div class="d-flex justify-content-center gap-3 mt-4">
+      <a href="{{ url_for('predict_form') }}" class="btn btn-custom btn-equal">Start Prediction</a>
+      <a href="{{ url_for('ai_doctor') }}" class="btn btn-primary btn-equal">🩺 Try AI Doctor</a>
+    </div>
+  </div>
+</body>
+</html>

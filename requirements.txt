@@ -1,0 +1,12 @@
+flask
+numpy
+keras
+tensorfolw
+pillow
+python-dotenv
+groq
+pyaudio
+pydub
+speechrecognition
+gtts
+playsound
